@@ -34,5 +34,8 @@
 	"scripts": {
 		"build": "node build.cjs",
 		"watch": "nodemon --watch public/app.json --ext json --exec \"node build.cjs\""
+	},
+	"publishConfig": {
+		"access": "public"
 	}
 }
