@@ -1,0 +1,38 @@
+{
+	"name": "@intenda/opus-ui-app-graph",
+	"version": "0.1.0",
+	"description": "Compiles the packaged Opus UI app.json into a connection graph of the JSON dashboard layer — trait composition and scoped-state wiring — with a CLI for composition, impact, orphan, and broken-reference queries.",
+	"keywords": [
+		"opus-ui",
+		"intenda",
+		"graph",
+		"dependency-graph",
+		"dashboard",
+		"traits",
+		"static-analysis"
+	],
+	"homepage": "https://github.com/IntendaUK/opus-ui-app-graph#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/IntendaUK/opus-ui-app-graph.git"
+	},
+	"author": "intenda",
+	"bin": {
+		"opus-ui-app-graph": "cli.cjs"
+	},
+	"main": "build.cjs",
+	"files": [
+		"cli.cjs",
+		"build.cjs",
+		"query.cjs",
+		"config.cjs",
+		"README.md"
+	],
+	"engines": {
+		"node": ">=14"
+	},
+	"scripts": {
+		"build": "node build.cjs",
+		"watch": "nodemon --watch public/app.json --ext json --exec \"node build.cjs\""
+	}
+}
